@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mediaos": {
+      "type": "http",
+      "url": "https://app.mediabuyingos.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_MEDIAOS_MCP_BETA_TOKEN"
+      }
+    }
+  }
+}

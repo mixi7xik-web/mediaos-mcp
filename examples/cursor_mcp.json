@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "mediaos": {
+      "type": "http",
+      "url": "https://app.mediabuyingos.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_MEDIAOS_MCP_BETA_TOKEN"
+      }
+    },
+    "mediaos-adspower": {
+      "command": "npx",
+      "args": ["-y", "@mediabuyingos/adspower-bridge"],
+      "env": {
+        "ADSPOWER_LOCAL_API": "http://local.adspower.net:50325",
+        "MEDIAOS_API_URL": "https://app.mediabuyingos.com"
+      }
+    }
+  }
+}
