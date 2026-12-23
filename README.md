@@ -45,7 +45,7 @@ Unlike local open-source Graph API wrappers that send requests from a single mac
 }
 ```
 
-Optional local antidetect profile bridge (`mediaos-adspower`) for refreshing `EAAB` tokens locally without exposing browser cookies to third parties: see [`examples/cursor_mcp.json`](./examples/cursor_mcp.json).
+Optional local antidetect profile bridge (`mediaos-adspower`, distributed to closed-beta workspaces as a standalone local Node.js `.mjs` script—never auto-fetched via public `npx`) for refreshing `EAAB` tokens locally without exposing browser cookies to third parties: see [`examples/cursor_mcp.json`](./examples/cursor_mcp.json).
 
 ---
 

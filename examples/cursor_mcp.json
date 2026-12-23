@@ -8,8 +8,8 @@
       }
     },
     "mediaos-adspower": {
-      "command": "npx",
-      "args": ["-y", "@mediabuyingos/adspower-bridge"],
+      "command": "node",
+      "args": ["/absolute/path/to/mediaos-adspower-bridge.mjs"],
       "env": {
         "ADSPOWER_LOCAL_API": "http://local.adspower.net:50325",
         "MEDIAOS_API_URL": "https://app.mediabuyingos.com"
