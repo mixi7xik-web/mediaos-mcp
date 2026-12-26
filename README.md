@@ -2,7 +2,7 @@
 
 [![Website](https://img.shields.io/badge/Docs_%26_Spec-mediabuyingos.com%2Fmcp-111315)](https://mediabuyingos.com/mcp/)
 [![Cloud Workspace](https://img.shields.io/badge/Cloud_App-app.mediabuyingos.com-16a34a)](https://app.mediabuyingos.com/signup)
-[![Glama MCP connector](https://glama.ai/mcp/connectors/com.mediabuyingos.app/media-os-facebook-meta-ads-and-cpa-tracker-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mediabuyingos.app/media-os-facebook-meta-ads-and-cpa-tracker-mcp)
+[![Glama MCP connector](https://glama.ai/mcp/connectors/com.mediabuyingos/mediaos-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.mediabuyingos/mediaos-mcp)
 [![AI Playbook SOP](https://img.shields.io/badge/AI_SOP-mediabuyingos.com%2Fai--playbook-0f766e)](https://mediabuyingos.com/ai-playbook/)
 
 **MediaOS MCP** connects AI agents (**Claude**, **Cursor**, **Google Antigravity**, **ChatGPT**, **Codex**) to a cloud **Facebook / Meta Ads** autolaunch and **CPA tracker attribution** workspace (`Keitaro` & `Skro`) built specifically for multi-account affiliate and performance media buyers.
